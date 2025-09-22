@@ -6,7 +6,7 @@ Este documento sirve como una guía para auditar el código y la documentación 
 *Estado de la Auditoría:*  
 - [ ] En Progreso  
 - [ ] Completado  
-- [ ] Aprobado por el Revisor: [Nombre del Revisor]  
+- [x] Aprobado por el Revisor: Ana Kimberly Hernández Pérez 
 
 ---
 
