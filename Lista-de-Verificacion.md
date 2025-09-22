@@ -55,10 +55,3 @@ Estos criterios garantizan la alineación del proyecto con la comunidad Stellar.
   3. El estado final se marca como *“Aprobado”*.  
 
 Esto asegura un enfoque profesional en la calidad del proyecto y valida la preparación del equipo para presentarse a la SCF.  
-
----
-
-✅ *Badge de Insignia Digital (para README.md):*  
-
-```md
-![Auditoría Completada](https://img.shields.io/badge/Auditor%C3%ADa-Completada-brightgreen)
